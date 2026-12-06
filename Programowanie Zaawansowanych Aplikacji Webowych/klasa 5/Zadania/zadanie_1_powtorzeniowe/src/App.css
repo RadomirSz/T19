@@ -1,0 +1,76 @@
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.card-heading,
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.field,
+.field-grid,
+.result-grid,
+.sequence-panel {
+  display: grid;
+  gap: 8px;
+}
+
+.field-grid,
+.result-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.result-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.field input,
+.button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+}
+
+.full-button {
+  margin-top: 12px;
+}
+
+.triangle-illustration svg {
+  display: block;
+  width: 100%;
+  max-height: 150px;
+  margin: 12px auto;
+}
+
+.sequence-list {
+  max-height: 200px;
+  overflow: auto;
+}
+
+@media (max-width: 800px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
