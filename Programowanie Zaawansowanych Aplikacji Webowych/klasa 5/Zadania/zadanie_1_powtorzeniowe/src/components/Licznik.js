@@ -6,13 +6,9 @@ function Licznik() {
   return (
     <section className="card" aria-labelledby="licznik-title">
       <div className="card-heading">
-        <div>
-          <p className="eyebrow">Interakcja</p>
-          <h2 id="licznik-title">Licznik</h2>
-        </div>
+        <h2>Licznik</h2>
       </div>
-      <p className="section-description">Zmieniaj wartość i obserwuj ją w obu polach.</p>
-      <div className="counter-display" aria-live="polite">{liczba}</div>
+      <p>{liczba}</p>
       <div className="button-row">
         <button className="button button-primary" type="button" onClick={() => setLiczba((wartosc) => wartosc + 3)}>
           Zwiększ <span aria-hidden="true">+3</span>

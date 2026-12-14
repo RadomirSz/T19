@@ -20,7 +20,7 @@ function Srednia() {
     }
 
     const iloraz = (koniec - poczatek) / krok;
-    const liczbaElementow = Math.floor(iloraz + Number.EPSILON * Math.max(1, Math.abs(iloraz)) * 4) + 1;
+    const liczbaElementow = Math.floor(iloraz) + 1;
     if (!Number.isSafeInteger(liczbaElementow) || liczbaElementow > 10000) {
       setBlad('Ciąg może zawierać maksymalnie 10 000 elementów.');
       setCiag([]);
@@ -51,7 +51,6 @@ function Srednia() {
           <h2 id="srednia-title">Średnia</h2>
         </div>
       </div>
-      <p className="section-description">Utwórz ciąg arytmetyczny i oblicz średnią jego elementów.</p>
       <form onSubmit={wypelnijTabele}>
         <div className="field-grid">
           <label className="field">

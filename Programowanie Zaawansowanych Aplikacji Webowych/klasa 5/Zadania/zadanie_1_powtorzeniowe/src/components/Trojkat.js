@@ -1,8 +1,15 @@
 import { useState } from 'react';
 
+const ilustracje = {
+  'trójkąt prostokątny': '/trojkaty/prostokatny.png',
+  'trójkąt równoboczny': '/trojkaty/rownoboczny.png',
+  'trójkąt równoramienny': '/trojkaty/rownoramienny.png',
+};
+
 function Trojkat() {
   const [boki, setBoki] = useState({ a: '', b: '', c: '' });
   const [wynik, setWynik] = useState(null);
+  const ilustracja = wynik ? ilustracje[wynik.rodzaj] : ilustracje['trójkąt równoramienny'];
 
   function oblicz(event) {
     event.preventDefault();
@@ -19,14 +26,13 @@ function Trojkat() {
 
     const bokiPosortowane = [a, b, c].sort((x, y) => x - y);
     const [najkrotszy, srodkowy, najdluzszy] = bokiPosortowane;
-    const rowne = (x, y) => Math.abs(x - y) <= Number.EPSILON * 10 * Math.max(x, y);
     let rodzaj = 'inny trójkąt';
 
-    if (rowne(najkrotszy ** 2 + srodkowy ** 2, najdluzszy ** 2)) {
+    if (najkrotszy ** 2 + srodkowy ** 2 === najdluzszy ** 2) {
       rodzaj = 'trójkąt prostokątny';
-    } else if (rowne(a, b) && rowne(b, c)) {
+    } else if (a === b && b === c) {
       rodzaj = 'trójkąt równoboczny';
-    } else if (rowne(a, b) || rowne(a, c) || rowne(b, c)) {
+    } else if (a === b || a === c || b === c) {
       rodzaj = 'trójkąt równoramienny';
     }
 
@@ -47,17 +53,12 @@ function Trojkat() {
           <h2 id="trojkat-title">Trójkąt</h2>
         </div>
       </div>
-      <p className="section-description">Podaj długości boków, aby sprawdzić rodzaj i wymiary trójkąta.</p>
       <div className="triangle-illustration">
-        <svg viewBox="0 0 260 155" role="img" aria-label="Ilustracja trójkąta z bokami a, b i c">
-          <path d="M37 132 112 22l111 110Z" fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-          <text x="69" y="77">a</text>
-          <text x="169" y="76">b</text>
-          <text x="125" y="151">c</text>
-          <circle cx="37" cy="132" r="4" fill="currentColor" />
-          <circle cx="112" cy="22" r="4" fill="currentColor" />
-          <circle cx="223" cy="132" r="4" fill="currentColor" />
-        </svg>
+        {ilustracja ? (
+          <img src={ilustracja} alt={wynik?.rodzaj ?? 'Przykładowy trójkąt równoramienny'} />
+        ) : (
+          <p>Brak ilustracji dla tego rodzaju trójkąta.</p>
+        )}
       </div>
       <form onSubmit={oblicz}>
         <div className="field-grid">
@@ -66,11 +67,9 @@ function Trojkat() {
               <span>{bok}:</span>
               <input
                 type="number"
-                min="0"
                 step="any"
                 value={boki[bok]}
                 onChange={(event) => setBoki({ ...boki, [bok]: event.target.value })}
-                required
               />
             </label>
           ))}
