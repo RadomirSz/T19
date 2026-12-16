@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Radomir</string>
+    <string-array name="preset_array">
+        <item>EUR</item>
+        <item>USD</item>
+        <item>GBP</item>
+    </string-array>
+</resources>

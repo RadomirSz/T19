@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    >
+
+    <Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:title="30"
+        android:background="@color/material_dynamic_primary80"/>
+
+    <EditText
+        android:id="@+id/kwotapln"
+        android:hint="kwota w PLN"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:entries="@array/preset_array"
+
+        android:layout_gravity="center">
+
+    </Spinner>
+
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:divider="@color/black"
+        android:layout_gravity="center"
+        >
+        <TableRow>
+            <TextView
+                android:text="1 GBP = 5 PLN"> </TextView>
+        </TableRow>
+        <TableRow>
+            <TextView
+                android:text="1 EUR = 4 PLN"/>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="1 USD = 3 PLN"/>
+        </TableRow>
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btn"
+        android:text="Przelicz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:id="@+id/tv"
+        android:hint="wynik"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+<!--    • Wynik wy´swietlany w TextView, zaokr ˛aglony do 2 miejsc po przecinku,-->
+<!--    • Walidacja: puste pole lub tekst nieb˛ed ˛acy liczb ˛a — bł ˛ad przez Toast,-->
+<!--    • Toolbar na górze aplikacji z numerem zdaj ˛acego.-->
+
+
+</LinearLayout>

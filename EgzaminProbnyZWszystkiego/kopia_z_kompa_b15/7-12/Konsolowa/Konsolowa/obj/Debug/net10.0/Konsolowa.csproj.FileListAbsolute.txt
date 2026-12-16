@@ -1,0 +1,14 @@
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\bin\Debug\net10.0\Konsolowa.exe
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\bin\Debug\net10.0\Konsolowa.deps.json
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\bin\Debug\net10.0\Konsolowa.runtimeconfig.json
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\bin\Debug\net10.0\Konsolowa.dll
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\bin\Debug\net10.0\Konsolowa.pdb
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.AssemblyInfoInputs.cache
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.AssemblyInfo.cs
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.csproj.CoreCompileInputs.cache
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.dll
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\refint\Konsolowa.dll
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.pdb
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\Konsolowa.genruntimeconfig.cache
+C:\Users\5Egr2\Desktop\7-12\Konsolowa\Konsolowa\obj\Debug\net10.0\ref\Konsolowa.dll

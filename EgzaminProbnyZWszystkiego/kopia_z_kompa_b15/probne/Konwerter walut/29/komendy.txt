@@ -1,0 +1,18 @@
+git init
+git add .
+git commit -m "Initial commit"
+git add .
+git commit -m "gitignore"
+git branch feature/logowanie
+git switch feature/logowanie
+git add .
+git commit -m "login 1"
+git switch master
+git add .
+git commit -m "login master"
+git merge feature/logowanie
+git add .
+git commit -m "merge"
+git branch -d feature/logowanie
+git log
+git revert 1e28687263f1020049bdf3f603cc47a98ae3a58f

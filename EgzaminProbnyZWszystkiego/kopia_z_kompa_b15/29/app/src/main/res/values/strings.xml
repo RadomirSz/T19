@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SzyfrCezara</string>
+    <string name="szyfr_cezara">Szyfr cezara</string>
+    <string name="wpisz_tekst">Wpisz tekst</string>
+    <string name="przesuni_cie_3">Przesunięcie: 3</string>
+    <string name="tryb_deszyfrowania">Tryb deszyfrowania</string>
+    <string name="wynik">Wynik:</string>
+</resources>
