@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Mobilna</string>
+    <string name="ustawiacz_tekstu_29">Ustawiacz tekstu - 29</string>
+    <string name="tekst">tekst</string>
+    <string name="czerowny">czerowny</string>
+    <string name="zielony">zielony</string>
+    <string name="niebieski">niebieski</string>
+    <string name="maly">maly</string>
+    <string name="sredni">sredni</string>
+    <string name="duzy">duzy</string>
+    <string name="pogrubienie">pogrubienie</string>
+    <string name="kursywa">kursywa</string>
+</resources>

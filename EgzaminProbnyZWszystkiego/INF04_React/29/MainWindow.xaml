@@ -1,0 +1,59 @@
+﻿<Window x:Class="_16_12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_16_12"
+        mc:Ignorable="d"
+        Title="Konfigurator zestawu. Wykonał 29" Height="450" Width="800"
+        Background="Lavender">
+    <Grid>
+        <StackPanel Orientation="Vertical">
+
+        <GroupBox Header="Podzespoły">
+            <StackPanel>
+                <Label Content="Procesor"/>
+                <ComboBox Name="procesor" SelectionChanged="procesor_SelectionChanged">
+                    <ComboBoxItem Content="Intel i3 (450zł)" />
+                    <ComboBoxItem Content="Intel i5 (850zł)"/>
+                    <ComboBoxItem Content="AMD Ryzen 5 (750zł)"/>
+                    <ComboBoxItem Content="AMD Ryzen 7 (1300zł)"/>
+                </ComboBox>
+
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Pamięć RAM"/>
+                    <Slider Name="sliderGB" Minimum="8" Maximum="64" Ticks="8, 16, 32, 64" IsSnapToTickEnabled="True" Value="16" Width="300" ValueChanged="Slider_ValueChanged"/>
+                    <Label Name="iloscRAM" Content="16 GB"/>
+                </StackPanel>
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Karta graficzna">
+            <StackPanel Orientation="Horizontal">
+                    <StackPanel>
+                        <RadioButton GroupName="grafika" Content="Zintegrowana (0zł)" IsChecked="True" Checked="RadioButton_Checked"/>
+                        <RadioButton GroupName="grafika" Content="rtx4060 (1400zł)" Checked="RadioButton_Checked_1"/>
+                        <RadioButton GroupName="grafika" Content="rx7800 (2300zł)" Checked="RadioButton_Checked_2"/>
+                    </StackPanel>
+                <Image Name="obraz" Source="/grafika/zintegrowana.png" Height="120"/>
+            </StackPanel>
+        </GroupBox>
+        <GroupBox Header="Dodatki">
+            <StackPanel>
+                <CheckBox Content="Monitor 24 (600 zł)" Checked="CheckBox_Checked" Name="Monitor"/>
+                <CheckBox Content="Klawiatura (150 zł)" Checked="CheckBox_Checked_1" Name="Klawiatura"/>
+                <CheckBox Content="Mysz (90 zł)" Checked="CheckBox_Checked_2" Name="Mysz"/>
+            </StackPanel>
+        </GroupBox>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Kod rabatowy: "/>
+                <TextBox Width="200" Name="KodRabatowy"  LostFocus="TextBox_LostFocus"></TextBox>
+                <Button Content="Oblicz cenę" Width="100" Height="30" Background="DarkSlateBlue" Foreground="White" Click="Button_Click"/>
+                <Label Name="wynik" Content="Cena: 0zł" FontWeight="Bold" FontSize="20"/>
+            </StackPanel>
+
+            <Button Content="Zamów" Width="200" Height="50" Background="DarkSlateBlue" Foreground="White"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>

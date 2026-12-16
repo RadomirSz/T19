@@ -1,0 +1,6 @@
+{ id: 1, nazwa: "Programowanie w C#", kategoria: 1, plik: "csharp.jpg", miejsca: 3 },
+{ id: 2, nazwa: "Aplikacje w React", kategoria: 1, plik: "react.jpg", miejsca: 0 },
+{ id: 3, nazwa: "Lutowanie od podstaw", kategoria: 2, plik: "lutowanie.jpg", miejsca: 5 },
+{ id: 4, nazwa: "Arduino i czujniki", kategoria: 2, plik: "arduino.jpg", miejsca: 1 },
+{ id: 5, nazwa: "Grafika w Blenderze", kategoria: 3, plik: "blender.jpg", miejsca: 4 },
+{ id: 6, nazwa: "Projektowanie logo", kategoria: 3, plik: "logo.jpg", miejsca: 2 }
